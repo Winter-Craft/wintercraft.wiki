@@ -1,29 +1,31 @@
 Welcome to the wintercraft wiki!
 
 # List o' plugins (under construction):
-- [Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)
-- [Working Drugs](https://www.curseforge.com/minecraft/bukkit-plugins/workingdrugs)
+## Semi-confirmed
 - [Anti-Relog](https://www.curseforge.com/minecraft/bukkit-plugins/anti-relog)
-- [Gods](https://www.curseforge.com/minecraft/bukkit-plugins/gods)
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
-- [Vampire](https://www.curseforge.com/minecraft/bukkit-plugins/vampire)
-- [Magic Spells](https://www.curseforge.com/minecraft/bukkit-plugins/magicspells)
-- [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
-- [RPGItems](https://www.spigotmc.org/resources/rpgitems.17549/)
-  - [RPGItems Reloaded](https://github.com/NyaaCat/RPGitems-reloaded/wiki/Power:-Command)
-- [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
+- [Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)
+- [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
+- [Gods](https://www.curseforge.com/minecraft/bukkit-plugins/gods)
 - [HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)
-- [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
-- [Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)
 - [Infernal Mobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
-- [Slimefun](https://dev.bukkit.org/projects/slimefun)
-- [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
 - [MCMMO](https://github.com/mcMMO-Dev/mcMMO/commit/7081e03c23f17b737c0e2529ab596268a8e21945#diff-600376dffeb79835ede4a0b285078036) (might have to shell out 10+ dollars for this :( )
-- Smeltery???
-- Commandbook?
+- [Magic Spells](https://www.curseforge.com/minecraft/bukkit-plugins/magicspells)
+- [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
+- [RPGItems Reloaded](https://github.com/NyaaCat/RPGitems-reloaded/wiki/Power:-Command)
+- [RPGItems](https://www.spigotmc.org/resources/rpgitems.17549/)
+- [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
+- [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
+- [Slimefun](https://dev.bukkit.org/projects/slimefun)
+- [Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)
+- [Towny](http://towny.palmergames.com/)
+- [Vampire](https://www.curseforge.com/minecraft/bukkit-plugins/vampire)
+- [Working Drugs](https://www.curseforge.com/minecraft/bukkit-plugins/workingdrugs)
+- [WorldEdit](https://dev.bukkit.org/projects/worldedit)
+- [WorldGuard](https://dev.bukkit.org/projects/worldguard)
+- [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
+
+## Suggestions:
+- Commandbook? (if yes, we have our own .jar compiled from the newest source, the latest release is broken)
 - Lockette? (broken?)
-- Dynmap?
-- WorldGuard?
-- Towny?
-- WorldEdit?
-- ???
+- Smeltery???
