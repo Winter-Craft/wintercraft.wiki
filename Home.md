@@ -28,6 +28,7 @@ Welcome to the wintercraft wiki!
 - [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
 
 ## Suggestions:
+- [TrainCarts](https://www.spigotmc.org/resources/traincarts.39592/) train plugin of some sort
 - Commandbook? (if yes, we have our own .jar compiled from the newest source, the latest release is broken)
 - Lockette? (broken?)
 - Smeltery???
