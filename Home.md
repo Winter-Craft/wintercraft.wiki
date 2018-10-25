@@ -16,6 +16,7 @@ Welcome to the wintercraft wiki!
 - [RPGItems](https://www.spigotmc.org/resources/rpgitems.17549/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
 - [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
+- [SkillAPI](https://www.spigotmc.org/resources/skillapi.4824/) (maybe even the [premium version](https://www.spigotmc.org/resources/skillapi-premium.28029/)?)
 - [Slimefun](https://dev.bukkit.org/projects/slimefun)
 - [Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)
 - [Towny](http://towny.palmergames.com/)
