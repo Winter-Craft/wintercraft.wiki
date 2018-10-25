@@ -10,6 +10,7 @@ Welcome to the wintercraft wiki!
 - [Magic Spells](https://www.curseforge.com/minecraft/bukkit-plugins/magicspells)
 - [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
 - [RPGItems](https://www.spigotmc.org/resources/rpgitems.17549/)
+  - [RPGItems Reloaded](https://github.com/NyaaCat/RPGitems-reloaded/wiki/Power:-Command)
 - [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
 - [HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
