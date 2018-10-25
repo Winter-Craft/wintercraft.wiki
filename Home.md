@@ -2,7 +2,7 @@ Welcome to the wintercraft wiki!
 
 # List o' plugins (under construction):
 ## Semi-confirmed
-- [Anti-Relog](https://www.curseforge.com/minecraft/bukkit-plugins/anti-relog)
+- [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/)
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
 - [Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
