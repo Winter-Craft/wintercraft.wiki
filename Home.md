@@ -17,6 +17,7 @@ Welcome to the wintercraft wiki!
 - [Infernal Mobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)
 - [Slimefun](https://dev.bukkit.org/projects/slimefun)
 - [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
+- MCMMO? 
 - Commandbook?
 - Lockette? (broken?)
 - Dynmap?
