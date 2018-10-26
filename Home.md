@@ -6,6 +6,7 @@ Welcome to the wintercraft wiki!
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
 - [Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)
+  - "Works on all servers above 1.7.2, but servers above 1.9 are not fully supported due to a Minecraft 1.9 bug that interferes with projectile collisions at close range." -Developer
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
 - [HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)
 - [LibDisguises](http://bit.ly/2grfX1X)
