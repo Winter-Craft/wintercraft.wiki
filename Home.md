@@ -10,10 +10,11 @@ Welcome to the wintercraft wiki!
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
 - [HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)
 - [LibDisguises](http://bit.ly/2grfX1X)
-  - [Dependency #1](https://www.spigotmc.org/resources/protocollib.1997/)
+  - Needs: [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 - [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/) (might have to shell out 10+ dollars for this :( )
   - [McMMO has their source on GitHub](https://github.com/mcMMO-Dev/mcMMO/commit/7081e03c23f17b737c0e2529ab596268a8e21945#diff-600376dffeb79835ede4a0b285078036), maybe we can just compile something from there?
-- [MageSpells](https://www.spigotmc.org/resources/magespells.5931/)
+- [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version.
+  - Needs: [TitleManager](https://www.spigotmc.org/resources/titlemanager.1049/), [EffectLib](https://dev.bukkit.org/projects/effectlib) and [ParticleAPI](https://www.spigotmc.org/resources/api-particleapi-1-7-1-8-1-9-1-10.2067/).
 - [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 - [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
 - [ProjectKorra](https://www.spigotmc.org/resources/projectkorra-core.2734/)
@@ -39,4 +40,4 @@ Welcome to the wintercraft wiki!
 ## Community suggestions:
 - [TrainCarts](https://www.spigotmc.org/resources/traincarts.39592/) train plugin of some sort
 - [Smeltery](https://www.spigotmc.org/resources/smeltery-free.35784/) (there's also a [premium version](https://www.spigotmc.org/resources/smeltery.38511/).)
-  - [Dependency #1](https://www.spigotmc.org/resources/item-entity-tile-nbt-api.7939/)
+  - Needs: [NBT Api or some shit](https://www.spigotmc.org/resources/item-entity-tile-nbt-api.7939/)
