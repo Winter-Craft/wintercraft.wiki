@@ -4,6 +4,7 @@ Welcome to the wintercraft wiki!
 ## Confirmed
 - [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/)
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
+  - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
 - [Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
 - [HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)
