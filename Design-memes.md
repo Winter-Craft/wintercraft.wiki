@@ -1,0 +1,1 @@
+- Project Korra might be OP as fuck, make special reward or scrap alltogether?
