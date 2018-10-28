@@ -17,7 +17,7 @@ Welcome to the wintercraft wiki!
   - Needs: [TitleManager](https://www.spigotmc.org/resources/titlemanager.1049/), [EffectLib](https://dev.bukkit.org/projects/effectlib) and [ParticleAPI](https://www.spigotmc.org/resources/api-particleapi-1-7-1-8-1-9-1-10.2067/).
 - [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 - [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
-  - Outdated to all hell and source code as list in Curse's restructure. Dead?
+  - Outdated to all hell and source code was lost in Curse's restructure. Dead?
 - [ProjectKorra](https://www.spigotmc.org/resources/projectkorra-core.2734/)
 - [RPGItems (Reloaded)](https://www.spigotmc.org/resources/rpgitems.17549/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
