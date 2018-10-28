@@ -16,6 +16,7 @@ Welcome to the wintercraft wiki!
 - [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version.
   - Needs: [TitleManager](https://www.spigotmc.org/resources/titlemanager.1049/), [EffectLib](https://dev.bukkit.org/projects/effectlib) and [ParticleAPI](https://www.spigotmc.org/resources/api-particleapi-1-7-1-8-1-9-1-10.2067/).
 - [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
+- [New Gods](https://dev.bukkit.org/projects/new-gods)
 - [PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)
   - Outdated to all hell and source code was lost in Curse's restructure. Dead?
 - [ProjectKorra](https://www.spigotmc.org/resources/projectkorra-core.2734/)
@@ -35,10 +36,10 @@ Welcome to the wintercraft wiki!
 - [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
   
 ## Previously confirmed, later removed:
-- ~~[Gods](https://www.curseforge.com/minecraft/bukkit-plugins/gods)~~: Removed by "executive order"
+- ~~[Gods](https://www.curseforge.com/minecraft/bukkit-plugins/gods)~~: Replaced by New gods
 - ~~[Infernal Mobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)~~: Replaced by MythicMobs
 - ~~[Magic Spells](https://www.curseforge.com/minecraft/bukkit-plugins/magicspells)~~: Replaced by MageSpells
-- ~~[Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)~~: Removed by "executive order"
+- ~~[Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)~~: Removed because broken
 - ~~[Working Drugs](https://www.curseforge.com/minecraft/bukkit-plugins/workingdrugs)~~: Broken as fuck
   
 ## Community suggestions:
