@@ -10,8 +10,7 @@ Welcome to the wintercraft wiki!
   - "Works on all servers above 1.7.2, but servers above 1.9 are not fully supported due to a Minecraft 1.9 bug that interferes with projectile collisions at close range." -Developer
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
 - [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases)
-- [LibDisguises](http://bit.ly/2grfX1X)
-  - Needs: [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+- [LibDisguises](http://bit.ly/2grfX1X) (needs ProtocolLib)
 - [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/) (might have to shell out 10+ dollars for this :( )
   - [McMMO has their source on GitHub](https://github.com/mcMMO-Dev/mcMMO/commit/7081e03c23f17b737c0e2529ab596268a8e21945#diff-600376dffeb79835ede4a0b285078036), maybe we can just compile something from there?
 - [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version. (needs TitleManager, EffectAPI and ParticleAPI (if on 1.10))
@@ -39,6 +38,7 @@ Welcome to the wintercraft wiki!
 - [TitleManager](https://www.spigotmc.org/resources/titlemanager.1049/)
 - [EffectLib](https://dev.bukkit.org/projects/effectlib)
 - [ParticleAPI](https://www.spigotmc.org/resources/api-particleapi-1-7-1-8-1-9-1-10.2067/)
+- [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 
 ## Previously confirmed, later removed:
 - ~~[HiddenOre Anti-Xray](https://www.spigotmc.org/resources/1-13-hiddenore-anti-xray.21411/)~~: Paper has anti-xray built in.
