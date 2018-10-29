@@ -2,12 +2,12 @@ Welcome to the wintercraft wiki!
 
 # List o' plugins (under construction):
 ## Confirmed
-- [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/)
+- [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/): Stops people from logging out while in combat.
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
 - [ChopTree](https://www.spigotmc.org/resources/choptree.2046/)
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases)
+- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids
 - [LibDisguises](http://bit.ly/2grfX1X) (needs ProtocolLib)
 - [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) (for permissions)
 - [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/) (might have to shell out 10+ dollars for this :( )
@@ -19,7 +19,7 @@ Welcome to the wintercraft wiki!
 - [RPGItems (Reloaded)](https://www.spigotmc.org/resources/rpgitems.17549/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
 - [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
-- [ShipsBridge](https://dev.bukkit.org/projects/shipsbridge) (Ships anti-temper plugin)
+- [ShipsBridge](https://dev.bukkit.org/projects/shipsbridge): Ships anti-temper plugin
 - [SkillAPI](https://www.spigotmc.org/resources/skillapi-premium.28029/) (needs MCCore)
 - [Slimefun](https://dev.bukkit.org/projects/slimefun)
 - [Towny](http://towny.palmergames.com/)
