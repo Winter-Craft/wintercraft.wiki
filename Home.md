@@ -7,7 +7,7 @@ Welcome to the wintercraft wiki!
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
 - [ChopTree](https://www.spigotmc.org/resources/choptree.2046/)
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids
+- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids (needs WorldEdit (?))
 - [LibDisguises](http://bit.ly/2grfX1X) (needs ProtocolLib)
 - [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) (for permissions)
 - [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/) (might have to shell out 10+ dollars for this :( )
