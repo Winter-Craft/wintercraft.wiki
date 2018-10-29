@@ -54,3 +54,5 @@ Welcome to the wintercraft wiki!
 - [TrainCarts](https://www.spigotmc.org/resources/traincarts.39592/) train plugin of some sort
 - [Smeltery](https://www.spigotmc.org/resources/smeltery-free.35784/) (there's also a [premium version](https://www.spigotmc.org/resources/smeltery.38511/).)
   - Needs: [NBT Api or some shit](https://www.spigotmc.org/resources/item-entity-tile-nbt-api.7939/)
+- [Ports](https://www.spigotmc.org/resources/ports.20139/)
+- [PostPidgeon](https://www.spigotmc.org/resources/postpigeon.60841/)
