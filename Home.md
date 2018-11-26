@@ -15,7 +15,6 @@ Welcome to the wintercraft wiki!
 - [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version. (needs TitleManager, EffectAPI and ParticleAPI (if on 1.10))
 - [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 - [New Gods](https://dev.bukkit.org/projects/new-gods)
-- [ProjectKorra](https://www.spigotmc.org/resources/projectkorra-core.2734/)
 - [RPGItems (Reloaded)](https://www.spigotmc.org/resources/rpgitems.17549/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
 - [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
@@ -48,6 +47,7 @@ Welcome to the wintercraft wiki!
 - ~~[Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)~~: Removed because broken
 - ~~[Working Drugs](https://www.curseforge.com/minecraft/bukkit-plugins/workingdrugs)~~: Broken as fuck
 - ~~[Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)~~: Put on ice, might come back.
+- ~~[ProjectKorra](https://www.spigotmc.org/resources/projectkorra-core.2734/)~~: OP as balls
   
 ## Community suggestions:
 - [TrainCarts](https://www.spigotmc.org/resources/traincarts.39592/) train plugin of some sort
