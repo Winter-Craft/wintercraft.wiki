@@ -5,6 +5,7 @@ Welcome to the wintercraft wiki!
 - [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/): Stops people from logging out while in combat.
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
+- [Cannons](https://www.spigotmc.org/resources/cannons.56764/): For adding cannons.
 - [ChopTree](https://www.spigotmc.org/resources/choptree.2046/): Quick chopping of the wood
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/): Mapping the server n shit
 - [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids
