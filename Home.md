@@ -5,14 +5,14 @@ Welcome to the wintercraft wiki!
 - [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/): Stops people from logging out while in combat.
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
-- [ChopTree](https://www.spigotmc.org/resources/choptree.2046/)
-- [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids (needs WorldEdit (?))
-- [LibDisguises](http://bit.ly/2grfX1X) (needs ProtocolLib)
-- [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) (for permissions)
-- [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/) (might have to shell out 10+ dollars for this :( )
-  - [McMMO has their source on GitHub](https://github.com/mcMMO-Dev/mcMMO/commit/7081e03c23f17b737c0e2529ab596268a8e21945#diff-600376dffeb79835ede4a0b285078036), maybe we can just compile something from there?
-- [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version. (needs TitleManager, EffectAPI and ParticleAPI (if on 1.10))
+- [ChopTree](https://www.spigotmc.org/resources/choptree.2046/): Quick chopping of the wood
+- [Dynmap](https://www.spigotmc.org/resources/dynmap.274/): Mapping the server n shit
+- [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids
+- [LibDisguises](http://bit.ly/2grfX1X): Admins can disguise themselves :) (needs ProtocolLib)
+- [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/): Permissions plugin
+- [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/): Skills and shit
+  - [Source](https://github.com/mcMMO-Dev/mcMMO/commit/7081e03c23f17b737c0e2529ab596268a8e21945#diff-600376dffeb79835ede4a0b285078036), maybe we can just compile something from there rather than paying up 10 dollaroos?
+- [MageSpells](https://www.spigotmc.org/resources/magespells.5931/), also has a premium version.
 - [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 - [New Gods](https://dev.bukkit.org/projects/new-gods)
 - [RPGItems (Reloaded)](https://www.spigotmc.org/resources/rpgitems.17549/)
@@ -26,9 +26,7 @@ Welcome to the wintercraft wiki!
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard) (needs WorldEdit)
 - [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
-
-
-
+  
   
 ### Libraries and other dependencies:
 - [MassiveCore](http://dev.bukkit.org/server-mods/mcore/)
@@ -43,7 +41,7 @@ Welcome to the wintercraft wiki!
 - ~~[Gods](https://www.curseforge.com/minecraft/bukkit-plugins/gods)~~: Replaced by New gods
 - ~~[Infernal Mobs](https://www.spigotmc.org/resources/infernal-mobs.2156/)~~: Replaced by MythicMobs
 - ~~[Magic Spells](https://www.curseforge.com/minecraft/bukkit-plugins/magicspells)~~: Replaced by MageSpells
-- ~~[PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)~~_ Outdated to high hell
+- ~~[PorteCoulissante](https://dev.bukkit.org/projects/portecoulissante)~~: Outdated to high hell
 - ~~[Smoking Pipes](https://www.spigotmc.org/resources/smoking-pipes.8326/)~~: Removed because broken
 - ~~[Working Drugs](https://www.curseforge.com/minecraft/bukkit-plugins/workingdrugs)~~: Broken as fuck
 - ~~[Crackshot](https://www.curseforge.com/minecraft/bukkit-plugins/crackshot)~~: Put on ice, might come back.
