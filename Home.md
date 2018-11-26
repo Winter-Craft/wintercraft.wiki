@@ -5,10 +5,12 @@ Welcome to the wintercraft wiki!
 - [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/): Stops people from logging out while in combat.
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
+  - Consider [this](https://github.com/boy0001/FastAsyncWorldedit/issues/1193) when setting up.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/): For adding cannons.
 - [ChopTree](https://www.spigotmc.org/resources/choptree.2046/): Quick chopping of the wood
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/): Mapping the server n shit
 - [FAWE](https://github.com/boy0001/FastAsyncWorldedit/releases): WorldEdit on steroids
+  - Consider [this](https://github.com/boy0001/FastAsyncWorldedit/issues/1193) when setting up.
 - [LibDisguises](http://bit.ly/2grfX1X): Admins can disguise themselves :) (needs ProtocolLib)
 - [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/): Permissions plugin
 - [MCMMO](https://www.spigotmc.org/resources/mcmmo.2445/): Skills and shit
@@ -26,6 +28,7 @@ Welcome to the wintercraft wiki!
 - [Vampire](https://www.curseforge.com/minecraft/bukkit-plugins/vampire) (needs MassiveCore)
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard) (needs WorldEdit)
+  - Consider [this](https://github.com/boy0001/FastAsyncWorldedit/issues/1193) when setting up.
 - [Zenchantments](https://dev.bukkit.org/projects/zenchantments)
   
   
