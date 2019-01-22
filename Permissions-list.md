@@ -1,9 +1,9 @@
 Because redundancy is the way to go.
 
-### AntiRelog:
+**AntiRelog**:
 - None  
 
-### Brewery:
+**Brewery**:
 - N/A  
 
 Cannons:
