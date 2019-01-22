@@ -6,98 +6,101 @@ Because redundancy is the way to go.
 **Brewery**:
 - N/A  
 
-Cannons:
+**Cannons**:
 - N/A  
 
-ChopTree:
+**ChopTree**:
 - i forgot lol  
 
-Dynmap:
+**CS CoreLib**:
+- uh  
+
+**Dynmap**:
 - dynmap.webchat: Allows user to use the webchat.  
 
-EffectLib:
+**EffectLib**:
 - N/A  
 
-FAVS (Fast Async Voxel Sniper):
+**FAVS (Fast Async Voxel Sniper)**:
 - N/A  
 
-FAWE (Fast Async World Edit):
+**FAWE (Fast Async World Edit)**:
 - N/A  
 
-LibsDisguises:
+**LibsDisguises**:
 - Surely something  
 
-LuckPerms:
+**LuckPerms**:
 - Import from pages  
 
-MageSpells Remastered: 
+**MageSpells Remastered**: 
 - ???  
 
-MassiveCore:
+**MassiveCore**:
 - None???  
 
-MCCore: 
+**MCCore**: 
 - Also none???  
 
-mcMMO:
+**mcMMO**:
 - Definitely something.  
 
-MythicMobs:
+**MythicMobs**:
 - Check  
 
-NewGods: 
+**NewGods**: 
 - Check  
 
-ProtocolLib:
+**ProtocolLib**:
 - None?  
 
-RPGItem Reloaded:
+**RPGItem Reloaded**:
 - Check  
 
-Runecraft:
+**Runecraft**:
 - Check  
 
-Ships:
+**Ships**:
 - Broken???  
 
-SkillAPI:
+**SkillAPI**:
 - Check  
 
-Skyoseasons:
-- check  
-
-Slimefun:
+**Skyoseasons**:
 - Check  
 
-TerrainControl:
+**Slimefun**:
+- Check  
+
+**TerrainControl**:
 - what  
 
-TitleManager:
+**TitleManager**:
 - Is this even  
 
-Towny: 
+**Towny**: 
 - Get the list  
 
-Vampire:
+**Vampire**:
 - I hope they have some  
 
-Vault:
+**Vault**:
 - Check  
 
-VoxelSniper:
+**VoxelSniper**:
 - Obsolete cuz of FAVS? Check.  
 
-WeatherFX:
+**WeatherFX**:
 - Hope they exist, check.  
 
-WorldBorder:
+**WorldBorder**:
 - Check  
 
-WorldEdit: 
+**WorldEdit**: 
 - Check  
 
-WorldGuard:
+**WorldGuard**:
 - Check  
 
-Zenchantments:
+**Zenchantments**:
 - ???  
