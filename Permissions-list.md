@@ -159,4 +159,4 @@ The Group `brewery.user` is the default Group and given to all Players. Included
 Template:  
 | Permission | Description | Info |
 |-------------|-------------|-----|
-|perm.perm|gives permission|idk what else|
+|perm.perm|gives permission|idk what else
