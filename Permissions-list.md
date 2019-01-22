@@ -1,7 +1,9 @@
 Because redundancy is the way to go.
 
 **AntiRelog**:
-- None  
+- antirelog.bypass: Bypasses logout cooldown.
+- antirelog.toggle: Allows the user to toggle the bypass on themselves.
+- antirelog.toggle.others: Allows the user to toggle the bypass on others.
 
 **Brewery**:
 - N/A  
