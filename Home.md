@@ -1,6 +1,6 @@
 Welcome to the wintercraft wiki!
 
-# List o' plugins (under construction):
+# List o' plugins:
 ## Confirmed
 - [Anti-Relog](https://www.spigotmc.org/resources/antirelog.22434/): Stops people from logging out while in combat.
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
@@ -20,10 +20,7 @@ Welcome to the wintercraft wiki!
 - [New Gods](https://dev.bukkit.org/projects/new-gods)
 - [RPGItems (Reloaded)](https://www.spigotmc.org/resources/rpgitems.17549/)
 - [Runecraft](https://www.curseforge.com/minecraft/bukkit-plugins/runecraft)
-- [Ships](https://www.curseforge.com/minecraft/bukkit-plugins/ships)
-- [ShipsBridge](https://dev.bukkit.org/projects/shipsbridge): Ships anti-temper plugin
 - [SkillAPI](https://www.spigotmc.org/resources/skillapi-premium.28029/) (needs MCCore)
-- [Slimefun](https://dev.bukkit.org/projects/slimefun)
 - [Towny](http://towny.palmergames.com/)
 - [Vampire](https://www.curseforge.com/minecraft/bukkit-plugins/vampire) (needs MassiveCore)
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
@@ -36,8 +33,6 @@ Welcome to the wintercraft wiki!
 - [MassiveCore](http://dev.bukkit.org/server-mods/mcore/)
 - [MCCore](http://dev.bukkit.org/bukkit-plugins/mccore/)
 - [TitleManager](https://www.spigotmc.org/resources/titlemanager.1049/)
-- [EffectLib](https://dev.bukkit.org/projects/effectlib)
-- [ParticleAPI](https://www.spigotmc.org/resources/api-particleapi-1-7-1-8-1-9-1-10.2067/)
 - [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 
 ## Previously confirmed, later removed:
