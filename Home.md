@@ -1,6 +1,9 @@
 Welcome to the wintercraft wiki!
 
 # List o' plugins:
+This list is only somewhat maintained. For the fully maintained list of plugins, go here:  
+https://docs.google.com/spreadsheets/d/1qtfks29LWBarFxQMABoC7H5tuJeumY0AkhyuI-HghUw/edit#gid=0
+
 ## Confirmed
 - [Brewery](https://www.curseforge.com/minecraft/bukkit-plugins/brewery)
   - Somewhat outdated, last updated for 1.10. Source code is available and [has been updated by the community](https://github.com/DevotedMC/Brewery).
