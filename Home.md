@@ -1,7 +1,7 @@
 Welcome to the wintercraft wiki!
 
 # List o' plugins:
-This list is only somewhat maintained. For the fully maintained list of plugins, go here:  
+**This list is only somewhat maintained. For the fully maintained list of plugins, go here:  **
 https://docs.google.com/spreadsheets/d/1qtfks29LWBarFxQMABoC7H5tuJeumY0AkhyuI-HghUw/edit#gid=0
 
 ## Confirmed
